@@ -18,7 +18,7 @@
 
 <h3 style="text-align: justify;"><span style="color:#2c3e50;"><span style="font-family:Comic Sans MS,cursive;"><strong>Web App Development</strong></span></span></h3>
 
-<p style="text-align: justify;"><span style="color:#2c3e50;">Our <span style="font-family:Comic Sans MS,cursive;"><strong>Website Development Company​</strong></span>​ build exciting web applications with high-end features from booking platforms to education management systems and admin panels.</span></p>
+<p style="text-align: justify;"><span style="color:#2c3e50;">Our <span style="font-family:Comic Sans MS,cursive;"><strong><a href="https://dxbapps.com/web-development.php">Website Development Company</a>​</strong></span>​ build exciting web applications with high-end features from booking platforms to education management systems and admin panels.</span></p>
 
 <h3 style="text-align: justify;"><span style="color:#2c3e50;"><span style="font-family:Comic Sans MS,cursive;"><strong>Web Maintenance Services</strong></span></span></h3>
 
@@ -94,7 +94,7 @@
 
 <h2 style="text-align: justify;"><span style="color:#2c3e50;"><span style="font-family:Comic Sans MS,cursive;"><strong>Ready to Expand Your Online Business into Something Even Greater? Let&#39;s Create It Together</strong></span></span></h2>
 
-<p style="text-align: justify;"><span style="color:#2c3e50;">Our <span style="font-family:Comic Sans MS,cursive;"><strong>Web Development Company Dubai</strong></span> don&#39;t create websites here at DXB APPS&mdash;we create presences on the internet which grow, engage with your customers, and convey your brand message as well as we&#39;re able. Whether you&#39;re launching a business online, revamping your existing site, or creating business solutions to your order, we equip you with expert advice and <span style="font-family:Comic Sans MS,cursive;"><strong><a href="https://dxbapps.com/web-development.php">Website Development&nbsp;Dubai</a></strong></span> throughout.</span></p>
+<p style="text-align: justify;"><span style="color:#2c3e50;">Our <span style="font-family:Comic Sans MS,cursive;"><strong>Web Development Company Dubai</strong></span> don&#39;t create websites here at DXB APPS&mdash;we create presences on the internet which grow, engage with your customers, and convey your brand message as well as we&#39;re able. Whether you&#39;re launching a business online, revamping your existing site, or creating business solutions to your order, we equip you with expert advice and <span style="font-family:Comic Sans MS,cursive;"><strong>Website Development&nbsp;Dubai</strong></span> throughout.</span></p>
 
 <p style="text-align: justify;"><span style="color:#2c3e50;">From strategy and design to <span style="font-family:Comic Sans MS,cursive;"><strong>Ecommerce Website Development Dubai​</strong></span> and then onto post-launch maintenance, we have your site generating value and competing on a level playing field in an online market.</span></p>
 
